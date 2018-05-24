@@ -6,8 +6,8 @@ This was done using python and arcgis, the repository and all files used can be 
 
 [Arcgis](https://www.arcgis.com/features/index.html) was used to generate files with the information describing basic administrative units in the Czech republic. This file would be later used to find the parent residential units to each basic residential unit found in the source file. All this was done using a student Arcgis license.
 
-After generating these file, they were connected using [Microsoft Access](https://products.office.com/en-us/access).
-The file can be found in .csv format [here](https://raw.githubusercontent.com/bosysebi/dataTransformation/master/ZUJ.csv) under the name **ZUJ.csv**.
+After generating these files, they were connected using [Microsoft Access](https://products.office.com/en-us/access).
+The resulting file can be found in .csv format [here](https://raw.githubusercontent.com/bosysebi/dataTransformation/master/ZUJ.csv) under the name **ZUJ.csv**.
 
 ### Python
 
@@ -21,8 +21,10 @@ The JSON file schema can be found [here](https://github.com/jirmed/mobile-presen
 ### Script
 
 The script can take 2 arguments from the command line (Either file to be transformed or both have to be present)
-1. The name of the file to be transformed. If none is entered, it will look for **bmo_db.csv** in the folder.
+1. The name of the file* to be transformed. If none is entered, it will look for **bmo_db.csv** in the folder.
 2. The name of the file where the output should be written. If none is entered, it will write the output into the **Zones.json** file by default.
+
+*the file must be in the same format as [here](https://github.com/jirmed/mobile-presence/wiki/Data) with the first line being the index
 
 The **ZUJ.csv** file has to be present in the script folder as well for it to work correctly.
 
