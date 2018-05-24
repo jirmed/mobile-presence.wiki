@@ -1,6 +1,6 @@
 The CSV file had to be transformed into a JSON file that can be used by the web app.
 
-This was done using python and arcgis, the repository and all files used can be found [here](https://github.com/bosysebi/dataTransformation)
+This was done using python and arcgis, the repository and all files used can be found [here](https://github.com/bosysebi/dataTransformation).
 
 ### ArcGIS
 
