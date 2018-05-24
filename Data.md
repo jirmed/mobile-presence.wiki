@@ -4,7 +4,7 @@ The data used in this Web application are publicly available and can be found [h
 
 It was made available by an unnamed mobile operator.
 
-This data represents the number of people present in the Brno region (Czech republic) in basic residential units. It was captured in September and October of 2016, and the number of users is the average number of mobile users captured during a workday/weekend during this period. The data is a .csv file in the following format
+This data represents the number of people present in the Brno region (Czech republic) in basic residential units. It was captured in September and October of 2016, and the number of users is the average number of mobile users captured during a workday/weekend during this period. The data is a .csv file with the format specified bellow.
 
 ## Data format
 
