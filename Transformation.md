@@ -1,1 +1,0 @@
-The data received from the mobile operator had to be transformed into a format usable by the web application.
